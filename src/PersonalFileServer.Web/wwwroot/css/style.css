@@ -254,3 +254,256 @@ header p {
         margin-left: 0;
     }
 }
+
+/* Library toolbar and file presentation */
+.folder-summary {
+    margin-top: 6px;
+    color: #737987;
+    font-size: 13px;
+}
+
+.library-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+    flex-wrap: wrap;
+}
+
+.library-toolbar[hidden] {
+    display: none;
+}
+
+.library-toolbar input[type="search"] {
+    flex: 1 1 220px;
+    min-width: 160px;
+    padding: 10px 13px;
+    border: 1px solid #dfe2e8;
+    border-radius: 8px;
+    background: white;
+    font: inherit;
+}
+
+.sort-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #626a78;
+    font-size: 13px;
+}
+
+.sort-control select {
+    padding: 9px 10px;
+    border: 1px solid #dfe2e8;
+    border-radius: 8px;
+    background: white;
+    color: #20242c;
+}
+
+.view-toggle {
+    display: flex;
+    gap: 4px;
+    padding: 3px;
+    border: 1px solid #dfe2e8;
+    border-radius: 8px;
+    background: white;
+}
+
+.view-button {
+    width: 36px;
+    height: 34px;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: #596171;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.view-button.active {
+    background: #e8eefb;
+    color: #3157a5;
+}
+
+.file-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 14px;
+}
+
+.file-card {
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 0;
+    background: white;
+    border: 1px solid #e7e9ee;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.file-card.clickable {
+    cursor: pointer;
+}
+
+.file-card.clickable:hover {
+    border-color: #b9c8e8;
+    background: #fbfcff;
+}
+
+.file-preview {
+    position: relative;
+    height: 145px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #f0f2f6;
+    color: #697386;
+    font-size: 42px;
+}
+
+.file-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.folder-preview {
+    background: #f3f5fa;
+}
+
+.file-type-preview {
+    font-size: 48px;
+}
+
+.video-play-mark {
+    position: absolute;
+    right: 9px;
+    bottom: 9px;
+    width: 29px;
+    height: 29px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(20, 24, 32, .78);
+    color: white;
+    font-size: 12px;
+}
+
+.file-details {
+    min-width: 0;
+    padding: 0 12px;
+}
+
+.file-details strong {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #20242c;
+}
+
+.file-details small {
+    display: block;
+    margin-top: 6px;
+    color: #737987;
+    font-size: 11px;
+}
+
+.file-actions {
+    display: flex;
+    gap: 7px;
+    padding: 0 12px 12px;
+    margin: 0;
+}
+
+.file-actions button {
+    flex: 1;
+    padding: 8px 9px;
+    border: 1px solid #dfe2e8;
+    border-radius: 6px;
+    background: white;
+    color: #3157a5;
+    cursor: pointer;
+}
+
+.file-actions button:hover {
+    background: #edf1fa;
+}
+
+.media-clickable {
+    cursor: pointer;
+}
+
+.file-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.file-card.list-item {
+    flex-direction: row;
+    align-items: center;
+    gap: 13px;
+    padding: 9px 12px;
+}
+
+.file-card.list-item .file-preview {
+    flex: 0 0 54px;
+    width: 54px;
+    height: 48px;
+    border-radius: 6px;
+    font-size: 25px;
+}
+
+.file-card.list-item .file-details {
+    flex: 1;
+    padding: 0;
+}
+
+.file-card.list-item .file-actions {
+    padding: 0;
+    margin-left: auto;
+}
+
+.file-card.list-item .file-actions button {
+    flex: 0 0 auto;
+}
+
+@media (max-width: 600px) {
+    .library-toolbar {
+        align-items: stretch;
+    }
+
+    .sort-control {
+        flex: 1 1 100%;
+        justify-content: space-between;
+    }
+
+    .sort-control select {
+        flex: 1;
+        max-width: 230px;
+    }
+
+    .file-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .file-preview {
+        height: 115px;
+    }
+
+    .file-card.list-item {
+        flex-wrap: wrap;
+    }
+
+    .file-card.list-item .file-actions {
+        width: 100%;
+        margin-left: 67px;
+    }
+}

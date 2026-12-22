@@ -211,4 +211,73 @@ public class StorageLibraryService
 
         return fullPath;
     }
+    public List<LibraryItem> SearchItems(int folderIndex, string searchTerm)
+    {
+        var folders = GetFolders();
+
+        if (folderIndex < 0 || folderIndex >= folders.Count)
+            throw new ArgumentOutOfRangeException(nameof(folderIndex));
+
+        if (string.IsNullOrWhiteSpace(searchTerm))
+            return [];
+
+        string rootPath = Path.GetFullPath(folders[folderIndex].Path);
+
+        if (!Directory.Exists(rootPath))
+            throw new DirectoryNotFoundException(
+                "The configured storage folder is unavailable.");
+
+        var results = new List<LibraryItem>();
+        var options = new EnumerationOptions
+        {
+            RecurseSubdirectories = true,
+            IgnoreInaccessible = true,
+            AttributesToSkip = FileAttributes.ReparsePoint,
+            ReturnSpecialDirectories = false
+        };
+
+        foreach (string entry in Directory.EnumerateFileSystemEntries(
+                     rootPath, "*", options))
+        {
+            try
+            {
+                string name = Path.GetFileName(entry);
+                if (name.Contains(searchTerm, StringComparison.OrdinalIgnoreCase))
+                {
+                    bool isDirectory = Directory.Exists(entry);
+                    FileSystemInfo info = isDirectory
+                        ? new DirectoryInfo(entry)
+                        : new FileInfo(entry);
+
+                    results.Add(new LibraryItem
+                    {
+                        Name = name,
+                        RelativePath = Path.GetRelativePath(rootPath, entry),
+                        IsDirectory = isDirectory,
+                        Size = isDirectory ? null : ((FileInfo)info).Length,
+                        LastModified = info.LastWriteTime,
+                        ContentType = isDirectory
+                            ? string.Empty
+                            : _fileTypeResolver.GetContentType(entry),
+                        CanPreview = !isDirectory &&
+                            _fileTypeResolver.CanPreview(entry)
+                    });
+                }
+            }
+            catch (IOException)
+            {
+                // Skip entries that cannot currently be read.
+            }
+            catch (UnauthorizedAccessException)
+            {
+                // Skip entries that cannot currently be accessed.
+            }
+        }
+
+        return results
+            .OrderByDescending(item => item.IsDirectory)
+            .ThenBy(item => item.Name)
+            .ToList();
+    }
+
 }
