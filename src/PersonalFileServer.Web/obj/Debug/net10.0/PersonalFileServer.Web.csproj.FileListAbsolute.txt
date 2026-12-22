@@ -33,3 +33,4 @@ F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\Pers
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wq5buagffk-{0}-cjt5g6qy7c-cjt5g6qy7c.gz
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\j1563opqin-{0}-wzm1k0vfh0-wzm1k0vfh0.gz
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wpmyiq38fs-{0}-ddpnfugj1l-ddpnfugj1l.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\m47t5g3ve7-{0}-0zn2okj07u-0zn2okj07u.gz

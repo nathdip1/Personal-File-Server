@@ -22,7 +22,7 @@ public sealed class LanServerService : IDisposable
         }
     }
 
-    public void Start()
+    public void Start(string? remotePassword = null)
     {
         if (IsRunning) return;
         string projectPath = FindWebProjectPath();
@@ -37,8 +37,8 @@ public sealed class LanServerService : IDisposable
         startInfo.ArgumentList.Add("--project");
         startInfo.ArgumentList.Add(projectPath);
         startInfo.ArgumentList.Add("--no-launch-profile");
-        startInfo.ArgumentList.Add("--urls");
-        startInfo.ArgumentList.Add($"http://0.0.0.0:{ServerPort}");
+        if (!string.IsNullOrWhiteSpace(remotePassword))
+            startInfo.Environment["PFS_REMOTE_PASSWORD"] = remotePassword;
         _serverProcess = Process.Start(startInfo)
             ?? throw new InvalidOperationException("The web server process could not be started.");
     }
