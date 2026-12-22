@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PersonalFileServer.Desktop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d467fe33193993052349605dba6337c3c866790")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f455e16881a85cc2a56f4dc38831db40894c1bda")]
 [assembly: System.Reflection.AssemblyProductAttribute("PersonalFileServer.Desktop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PersonalFileServer.Desktop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

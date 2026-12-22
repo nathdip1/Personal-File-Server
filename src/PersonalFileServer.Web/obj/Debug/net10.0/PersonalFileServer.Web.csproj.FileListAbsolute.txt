@@ -1,5 +1,6 @@
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\bin\Debug\net10.0\appsettings.Development.json
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\bin\Debug\net10.0\appsettings.json
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\bin\Debug\net10.0\PersonalFileServer.Web.staticwebassets.runtime.json
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\bin\Debug\net10.0\PersonalFileServer.Web.staticwebassets.endpoints.json
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\bin\Debug\net10.0\PersonalFileServer.Web.exe
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\bin\Debug\net10.0\PersonalFileServer.Web.deps.json
@@ -12,10 +13,17 @@ F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\Pers
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\PersonalFileServer.Web.AssemblyInfo.cs
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\PersonalFileServer.Web.csproj.CoreCompileInputs.cache
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\PersonalFileServer.Web.MvcApplicationPartsAssemblyInfo.cache
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\PersonalFileServer.Web.sourcelink.json
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\scopedcss\bundle\PersonalFileServer.Web.styles.css
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\rzhcb7f363-{0}-fbnbhg90l3-fbnbhg90l3.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wq5buagffk-{0}-cjt5g6qy7c-cjt5g6qy7c.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\j1563opqin-{0}-wzm1k0vfh0-wzm1k0vfh0.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wpmyiq38fs-{0}-ddpnfugj1l-ddpnfugj1l.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\ilwqt8iqx8-{0}-zz4m6apl7l-zz4m6apl7l.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\m47t5g3ve7-{0}-0zn2okj07u-0zn2okj07u.gz
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\staticwebassets.build.json
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\staticwebassets.development.json
@@ -26,11 +34,3 @@ F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\refi
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\PersonalFileServer.Web.pdb
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\PersonalFileServer.Web.genruntimeconfig.cache
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\ref\PersonalFileServer.Web.dll
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\bin\Debug\net10.0\PersonalFileServer.Web.staticwebassets.runtime.json
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\rzhcb7f363-{0}-fbnbhg90l3-fbnbhg90l3.gz
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\ilwqt8iqx8-{0}-zz4m6apl7l-zz4m6apl7l.gz
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\PersonalFileServer.Web.sourcelink.json
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wq5buagffk-{0}-cjt5g6qy7c-cjt5g6qy7c.gz
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\j1563opqin-{0}-wzm1k0vfh0-wzm1k0vfh0.gz
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wpmyiq38fs-{0}-ddpnfugj1l-ddpnfugj1l.gz
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\m47t5g3ve7-{0}-0zn2okj07u-0zn2okj07u.gz
