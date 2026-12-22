@@ -1,0 +1,118 @@
+﻿
+<Window x:Class="PersonalFileServer.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Personal File Server"
+        Height="600"
+        Width="900"
+        MinHeight="500"
+        MinWidth="700"
+        WindowStartupLocation="CenterScreen"
+        Background="#F4F5F8">
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,25">
+            <TextBlock Text="Personal File Server"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       Foreground="#20242C"/>
+
+            <TextBlock Text="Manage your personal storage locations"
+                       FontSize="14"
+                       Foreground="#737987"
+                       Margin="0,8,0,0"/>
+        </StackPanel>
+
+        <!-- Storage selection -->
+        <Border Grid.Row="1"
+                Background="White"
+                Padding="20"
+                CornerRadius="10"
+                Margin="0,0,0,20">
+
+            <StackPanel>
+                <TextBlock Text="Storage Locations"
+                           FontSize="19"
+                           FontWeight="SemiBold"/>
+
+                <TextBlock Text="Add one or multiple folders from your computer."
+                           Foreground="#737987"
+                           Margin="0,8,0,18"/>
+
+                <Button Content="+ Add Folder"
+                        Width="130"
+                        Height="38"
+                        HorizontalAlignment="Left"
+                        Background="#3157A5"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Click="AddFolder_Click"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Selected folders -->
+        <Border Grid.Row="2"
+                Background="White"
+                Padding="20"
+                CornerRadius="10">
+
+            <DockPanel>
+                <TextBlock DockPanel.Dock="Top"
+                           Text="Selected Folders"
+                           FontSize="17"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,15"/>
+
+                <ListBox x:Name="FolderList"
+                         BorderThickness="0"
+                         Background="Transparent">
+
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Border Padding="12"
+                                    Margin="0,3"
+                                    Background="#F4F5F8"
+                                    CornerRadius="6">
+
+                                <DockPanel>
+                                    <Button Content="Remove"
+                                            DockPanel.Dock="Right"
+                                            Padding="10,5"
+                                            Click="RemoveFolder_Click"/>
+
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Name}"
+                                                   FontWeight="SemiBold"/>
+
+                                        <TextBlock Text="{Binding Path}"
+                                                   FontSize="12"
+                                                   Foreground="#737987"
+                                                   TextWrapping="Wrap"/>
+                                    </StackPanel>
+                                </DockPanel>
+
+                            </Border>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+
+                </ListBox>
+            </DockPanel>
+        </Border>
+
+        <!-- Footer -->
+        <TextBlock Grid.Row="3"
+                   x:Name="StatusText"
+                   Text="No folders selected"
+                   Foreground="#737987"
+                   Margin="0,15,0,0"/>
+
+    </Grid>
+</Window>

@@ -1,0 +1,256 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #20242c;
+}
+
+.sidebar {
+    position: fixed;
+    width: 230px;
+    height: 100vh;
+    padding: 28px 20px;
+    background: #171a23;
+    color: white;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar a {
+    color: #c5c8d0;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #303746;
+    color: white;
+}
+
+.main {
+    margin-left: 230px;
+    padding: 35px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #737987;
+}
+
+.status {
+    padding: 9px 15px;
+    background: #e1e9ff;
+    color: #3157a5;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.welcome {
+    margin-top: 40px;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e7e9ee;
+}
+
+.welcome p {
+    color: #737987;
+}
+
+.storage {
+    margin-top: 35px;
+}
+
+.storage-card {
+    padding: 22px;
+    background: white;
+    border: 1px solid #e7e9ee;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.storage-card strong {
+    color: #737987;
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .storage-card {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+.storage-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.storage-card {
+    padding: 20px;
+    background: white;
+    border: 1px solid #e7e9ee;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.storage-card strong {
+    color: #20242c;
+}
+
+.storage-card p {
+    margin-bottom: 0;
+    color: #737987;
+    font-size: 13px;
+}
+
+.library-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.back-button {
+    padding: 9px 15px;
+    border: 1px solid #dfe2e8;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+}
+
+.breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    margin: 15px 0;
+    color: #737987;
+}
+
+.breadcrumb button {
+    border: none;
+    background: transparent;
+    color: #3157a5;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.storage-card,
+.file-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background: white;
+    border: 1px solid #e7e9ee;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.storage-card {
+    cursor: pointer;
+}
+
+.storage-card:hover,
+.file-card.clickable:hover {
+    background: #f0f3fa;
+}
+
+.storage-card strong,
+.file-card strong {
+    display: block;
+}
+
+.storage-card small,
+.file-card small {
+    display: block;
+    margin-top: 6px;
+    color: #737987;
+    overflow-wrap: anywhere;
+}
+
+.file-card.clickable {
+    cursor: pointer;
+}
+
+.file-card {
+    min-width: 0;
+}
+
+.file-details {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.file-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-left: auto;
+}
+
+.file-actions button {
+    padding: 8px 12px;
+    border: 1px solid #dfe2e8;
+    border-radius: 6px;
+    background: white;
+    color: #3157a5;
+    cursor: pointer;
+}
+
+.file-actions button:hover {
+    background: #edf1fa;
+}
+
+@media (max-width: 600px) {
+    .file-card {
+        flex-wrap: wrap;
+    }
+
+    .file-actions {
+        width: 100%;
+        margin-left: 0;
+    }
+}

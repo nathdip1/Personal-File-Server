@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal File Server</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/features/media-viewer.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>My Files</h2>
+
+        <nav>
+            <a class="active" href="/">All Files</a>
+            <a href="#" id="photosLink">Photos</a>
+            <a href="#" id="videosLink">Videos</a>
+            <a href="#" id="sharedLink">Shared Links</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <header>
+            <div>
+                <h1>Personal File Server</h1>
+                <p>Your personal storage space</p>
+            </div>
+
+            <span class="status">Local Server</span>
+        </header>
+
+        <section class="welcome">
+            <h2>Welcome to your file server</h2>
+            <p>Browse your configured storage locations.</p>
+        </section>
+
+        <section class="storage">
+
+            <div class="library-header">
+                <h3>File Library</h3>
+                <button id="backButton" class="back-button" hidden>
+                    Back to Locations
+                </button>
+            </div>
+
+            <div id="breadcrumb" class="breadcrumb"></div>
+
+            <div id="storage-list" class="storage-list">
+                Loading...
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/js/app.js"></script>
+    <script src="/js/features/media-viewer.js"></script>
+<script src="/js/app.js"></script>
+
+</body>
+</html>
