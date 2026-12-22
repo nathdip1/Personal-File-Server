@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PersonalFileServer.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3d9e0682c100dba1e0e764ec35c0ff028eaa584a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+12d73c4770b4128fa67fd4012b835de94824620f")]
 [assembly: System.Reflection.AssemblyProductAttribute("PersonalFileServer.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PersonalFileServer.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

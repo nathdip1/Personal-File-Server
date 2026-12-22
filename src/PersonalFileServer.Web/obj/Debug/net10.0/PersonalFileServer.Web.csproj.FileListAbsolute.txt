@@ -30,6 +30,6 @@ F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\bin\Debug\net10.0\Pers
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\rzhcb7f363-{0}-fbnbhg90l3-fbnbhg90l3.gz
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\ilwqt8iqx8-{0}-zz4m6apl7l-zz4m6apl7l.gz
 F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\PersonalFileServer.Web.sourcelink.json
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wq5buagffk-{0}-w76gkqjw5a-w76gkqjw5a.gz
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\j1563opqin-{0}-k6q0hc776t-k6q0hc776t.gz
-F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wpmyiq38fs-{0}-m5zgj389iv-m5zgj389iv.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wq5buagffk-{0}-cjt5g6qy7c-cjt5g6qy7c.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\j1563opqin-{0}-wzm1k0vfh0-wzm1k0vfh0.gz
+F:\Projects\PersonalFileServer\src\PersonalFileServer.Web\obj\Debug\net10.0\compressed\wpmyiq38fs-{0}-ddpnfugj1l-ddpnfugj1l.gz
